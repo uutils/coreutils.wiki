@@ -60,3 +60,13 @@ We would like to generate nice manpages with the same information as the user do
   - Rust
   - Optimization techniques
   - (preferably) mathematics
+
+## Pure Rust `stdbuf`
+The `stdbuf` utility currently contains C++ code, which is compiled at build time and injected into the command that is being executed at runtime. Ideally, this code would be written in Rust as well, so that we don't need the additional dependencies to compile C++.
+
+- Difficulty: TBD
+- Size: TBD
+- Mentors: TBD
+- Required skills:
+  - Rust
+  - C++
