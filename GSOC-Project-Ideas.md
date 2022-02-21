@@ -10,10 +10,10 @@ Support for localization for formatting, quoting & sorting in various utilities,
 Better integration with the GNU tests, because they usually test many cases in one sh file and I would like to have more detailed feedback on how many tests inside a file are passing.
 
 ## A multicall binary and core library for `findutils`
-`findutils` currently just exists of a few unconnected binaries. It would be nice to have a multicall binary (like `coreutils`) and a library of shared functions (like `uucore`).
+`findutils` currently exists of a few unconnected binaries. It would be nice to have a multicall binary (like `coreutils`) and a library of shared functions (like `uucore`).
 
 ## Manpages
-We would like to generate nice manpages with the same information as the user documentation.
+We would like to generate nice manpages with the same information as the user documentation. These should be generated automatically and formatted nicely.
 
 ## Refactoring `factor`
-`factor` is currently significantly slower than GNU `factor` and only supports numbers up to 2^64-1. See https://github.com/uutils/coreutils/issues/1559 and https://github.com/uutils/coreutils/issues/1456 for more information. 
+`factor` is currently significantly slower than GNU `factor` and only supports numbers up to 2^64-1. See [issue 1559](https://github.com/uutils/coreutils/issues/1559) and [issue 1456](https://github.com/uutils/coreutils/issues/1456) for more information.
