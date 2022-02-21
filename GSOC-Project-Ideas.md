@@ -1,4 +1,4 @@
-This page contains project ideas for the Google Summer of Code for uutils.
+This page contains project ideas for the Google Summer of Code for uutils. Feel free to suggest project ideas of your own.
 
 [Guidelines for the project list](https://google.github.io/gsocguides/mentor/defining-a-project-ideas-list)
 
