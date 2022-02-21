@@ -2,7 +2,7 @@
 The `stty` utility is currently not implemented, but should be included.
 
 ## Localization
-Support for localization for formatting, quoting & sorting
+Support for localization for formatting, quoting & sorting in various utilities, like `date`, `ls` and `sort`.
 
 ## Better GNU test reports
 Better integration with the GNU tests, because they usually test many cases in one sh file and I would like to have more detailed feedback on how many tests inside a file are passing.
