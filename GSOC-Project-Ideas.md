@@ -1,3 +1,5 @@
+This page contains project ideas for the Google Summer of Code for uutils.
+
 ## Implement `stty`
 The `stty` utility is currently not implemented, but should be included.
 
