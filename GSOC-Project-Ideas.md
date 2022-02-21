@@ -5,40 +5,58 @@ This page contains project ideas for the Google Summer of Code for uutils. Feel 
 ## Implement `stty`
 The `stty` utility is currently not implemented, but should be included.
 
-Required skills:
-- Rust
-- Basic knowledge about the terminal
+- Difficulty: TBD
+- Size: TBD
+- Mentors: TBD
+- Required skills:
+  - Rust
+  - Basic knowledge about the terminal
 
 ## Localization
 Support for localization for formatting, quoting & sorting in various utilities, like `date`, `ls` and `sort`.
 
-Required skills:
-- Rust
+- Difficulty: TBD
+- Size: TBD
+- Mentors: TBD
+- Required skills:
+  - Rust
 
 ## Better GNU test reports
 Better integration with the GNU tests, because they usually test many cases in one sh file and I would like to have more detailed feedback on how many tests inside a file are passing.
 
-Required skills:
-- Rust
-- Bash
-- (preferably) CI/CD
+- Difficulty: TBD
+- Size: TBD
+- Mentors: TBD
+- Required skills:
+  - Rust
+  - Bash
+  - (preferably) CI/CD
 
 ## A multicall binary and core library for `findutils`
 `findutils` currently exists of a few unconnected binaries. It would be nice to have a multicall binary (like `coreutils`) and a library of shared functions (like `uucore`).
 
-Required skills:
-- Rust
+- Difficulty: TBD
+- Size: TBD
+- Mentors: TBD
+- Required skills:
+  - Rust
 
 ## Manpages
 We would like to generate nice manpages with the same information as the user documentation. These should be generated automatically and formatted nicely.
 
-Required skills:
-- Rust
+- Difficulty: TBD
+- Size: TBD
+- Mentors: TBD
+- Required skills:
+  - Rust
 
 ## Refactoring `factor`
 `factor` is currently significantly slower than GNU `factor` and only supports numbers up to 2^64-1. See [issue 1559](https://github.com/uutils/coreutils/issues/1559) and [issue 1456](https://github.com/uutils/coreutils/issues/1456) for more information.
 
-Required skills:
-- Rust
-- Optimization techniques
-- (preferably) mathematics
+- Difficulty: hard
+- Size: TBD
+- Mentors: TBD
+- Required skills:
+  - Rust
+  - Optimization techniques
+  - (preferably) mathematics
