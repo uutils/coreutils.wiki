@@ -1,5 +1,7 @@
 This page contains project ideas for the Google Summer of Code for uutils.
 
+[Guidelines for the project list](https://google.github.io/gsocguides/mentor/defining-a-project-ideas-list)
+
 ## Implement `stty`
 The `stty` utility is currently not implemented, but should be included.
 
