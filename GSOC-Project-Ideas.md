@@ -1,5 +1,3 @@
-# Google Summer of Code Project Ideas
-
 ## Implement `stty`
 The `stty` utility is currently not implemented, but should be included.
 
