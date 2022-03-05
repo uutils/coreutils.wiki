@@ -60,3 +60,28 @@ We would like to generate nice manpages with the same information as the user do
   - Rust
   - Optimization techniques
   - (preferably) mathematics
+
+## Symbolic/Fuzz Testing and Formal Verification of Tool Grammars
+See [Using Lightweight Formal Methods to Validate a Key Value Storage Node In Amazon S3](https://www.amazon.science/publications/using-lightweight-formal-methods-to-validate-a-key-value-storage-node-in-amazon-s3).
+
+Most KLEE scaffolding was done for [KLEE 2021](https://project-oak.github.io/rust-verification-tools/2021/07/14/coreutils.html). 
+
+Start with "wc", formalize the command line grammar. Get it working under AFL++ and Klee. Add several proofs of resource use and correctness - especially proofs about operating system calls and memory/cache usage. Generalize to other tools. Try to unify the seeds for the fuzzer and KLEE so they can help each other find new paths. Use QEMU to test several operating systems and architectures. Automate detection of performance regressions - try to hunt for [accidentally quadratic](https://accidentallyquadratic.tumblr.com) behavior.
+
+Specific to "wc" - formalize the inner loop over a UTF-8 buffer into a finite state automata with counters that can generalize into SIMD width operations like [simdjson](https://simdjson.org). Further generalize into a monoid so K processors can combine results.
+
+- Difficulty: Mixed
+- Size: Mixed
+- Mentors: TBD  - informally @chadbrewbaker
+- Required skills:
+  - Rust
+  - KLEE
+  - Fuzzers like AFL++
+  - Grammar testing frameworks like [LARK](https://github.com/ligurio/lark-grammars/tree/master/lark_grammars/grammars)
+  - /usr/bin/time -v (and similar tools for Widows/OSX).
+  - Alloy, TLA+, [P](https://github.com/p-org/P)
+  - System call tracing with [strace](https://jvns.ca/blog/2014/02/17/spying-on-ssh-with-strace/), [uftrace](https://github.com/namhyung/uftrace) etc.
+  - SMT solvers like [Z3](https://www.philipzucker.com/programming-and-interactive-proving-with-z3py/) and CVC5 for superoptimization and proofs of automata equivalence.
+  - [SOUPER](https://github.com/google/souper) and [CompilerExplorer](https://godbolt.org) 
+  - Basic statistics on quantiles (histograms) for outlier detection. The math is simple as generalizing from one to k medians but the formal notation is [complex](https://aakinshin.net/posts/thdqe-hdi/). 
+  - [MPI-IO](https://wgropp.cs.illinois.edu/courses/cs598-s16/lectures/lecture32.pdf), just enough to read a file into k parts and combine "wc" outputs to understand multicore scaling. 
