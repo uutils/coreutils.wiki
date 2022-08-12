@@ -4,7 +4,7 @@
 
 <a href="https://github.com/uutils/coreutils/releases"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/uutils/coreutils/releases">Coreutils for Mac</a>
 
-<a href="https://github.com/uutils/coreutils/releases"><img src="https://www.rvmis.com/vendor/Tux.svg.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/uutils/coreutils/releases">Coreutils for Linux</a>
+<a href="https://github.com/uutils/coreutils/releases"><img src="https://ih1.redbubble.net/image.571457495.4502/flat,750x,075,f-pad,750x1000,f8f8f8.u3.jpg" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/uutils/coreutils/releases">Coreutils for Linux</a>
 
 
 
