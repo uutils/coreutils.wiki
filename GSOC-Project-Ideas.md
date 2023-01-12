@@ -15,9 +15,11 @@ See issues: [#3859](https://github.com/uutils/coreutils/issues/3859), [#3860](ht
   - Basic knowledge about the terminal
 
 ## Localization
-Support for localization for formatting, quoting & sorting in various utilities, like `date`, `ls` and `sort`.
+Support for localization for formatting, quoting & sorting in various utilities, like `date`, `ls` and `sort`. For this project, we need to figure out how to deal with locale data. The first option is to use the all-Rust `icu4x` library, which has a different format than what distributions usually provide. In this case a solution _could_ be to write a custom `localedef`-like command. The second option is to use a wrapper around the C `icu` library, which comes with the downside of being a C dependency.
 
-See issues: [#3997](https://github.com/uutils/coreutils/issues/3997), [#1919](https://github.com/uutils/coreutils/issues/1919#issuecomment-846471073), [#3584](https://github.com/uutils/coreutils/issues/3584).
+This is described in detail in [issue #3997](https://github.com/uutils/coreutils/issues/3997).
+
+And was also discussed in [#1919](https://github.com/uutils/coreutils/issues/1919#issuecomment-846471073), [#3584](https://github.com/uutils/coreutils/issues/3584).
 
 - Difficulty: TBD
 - Size: TBD
