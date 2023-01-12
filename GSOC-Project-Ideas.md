@@ -5,6 +5,13 @@ This page contains project ideas for the Google Summer of Code for uutils. Feel 
 ## Implement `stty`
 The `stty` utility is currently only partially implemented and should be expanded.
 
+See the following issues:
+- https://github.com/uutils/coreutils/issues/3859
+- https://github.com/uutils/coreutils/issues/3860
+- https://github.com/uutils/coreutils/issues/3861
+- https://github.com/uutils/coreutils/issues/3862
+- https://github.com/uutils/coreutils/issues/3863
+
 - Difficulty: TBD
 - Size: TBD
 - Mentors: TBD
