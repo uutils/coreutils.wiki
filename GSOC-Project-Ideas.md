@@ -100,3 +100,15 @@ We want to support the Redox operating system, but are not actively testing agai
 - Mentors: TBD
 - Required skills:
   - Rust
+
+## Port GNU's `parse_datetime`
+GNU coreutils has a particularly complex function called `parse_datetime`, which parses absolute and relative date and time according to the rules specified [in the documentation](https://www.gnu.org/software/coreutils/manual/html_node/Date-input-formats.html). We currently only support a small subset of the formats that GNU's `parse_datetime` supports. This function is used for the `-d` option of `touch` and as input to `date`.
+
+See [PR 4193](https://github.com/uutils/coreutils/pull/4193) and [`parse_date` in `touch`](https://github.com/uutils/coreutils/blob/6a9660f9f64c44db85ee2c130d892946d78781ab/src/uu/touch/src/touch.rs#L334)
+
+- Difficulty: TBD
+- Size: TBD
+- Mentors: TBD
+- Required skills:
+  - Rust
+  - Parsing
