@@ -39,6 +39,8 @@ Better integration with the GNU tests, because they usually test many cases in o
 ## A multicall binary and core library for `findutils`
 `findutils` currently exists of a few unconnected binaries. It would be nice to have a multicall binary (like `coreutils`) and a library of shared functions (like `uucore`).
 
+This also might require thinking about sharing code between coreutils and findutils.
+
 - Difficulty: TBD
 - Size: TBD
 - Mentors: TBD
