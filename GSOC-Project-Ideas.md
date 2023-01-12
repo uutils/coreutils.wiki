@@ -3,7 +3,7 @@ This page contains project ideas for the Google Summer of Code for uutils. Feel 
 [Guidelines for the project list](https://google.github.io/gsocguides/mentor/defining-a-project-ideas-list)
 
 ## Implement `stty`
-The `stty` utility is currently not implemented, but should be included.
+The `stty` utility is currently only partially implemented and should be expanded.
 
 - Difficulty: TBD
 - Size: TBD
@@ -13,7 +13,7 @@ The `stty` utility is currently not implemented, but should be included.
   - Basic knowledge about the terminal
 
 ## Localization
-Support for localization for formatting, quoting & sorting in various utilities, like `date`, `ls` and `sort`.
+Support for localization for formatting, quoting & sorting in various utilities, like `date`, `ls` and `sort`. See https://github.com/uutils/coreutils/issues/3997.
 
 - Difficulty: TBD
 - Size: TBD
