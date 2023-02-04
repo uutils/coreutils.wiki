@@ -2,6 +2,16 @@ This page contains project ideas for the Google Summer of Code for uutils. Feel 
 
 [Guidelines for the project list](https://google.github.io/gsocguides/mentor/defining-a-project-ideas-list)
 
+Summarizing that page, each project should include:
+- Title
+- Description
+- Expected outputs
+- Skills required/preferred
+- Possible mentors
+- Size (either ~175 or ~350 hours)
+- Difficulty (easy, medium or hard)
+
+
 ## Implement `stty`
 The `stty` utility is currently only partially implemented and should be expanded.
 
