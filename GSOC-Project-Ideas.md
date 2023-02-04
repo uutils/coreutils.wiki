@@ -17,9 +17,9 @@ The `stty` utility is currently only partially implemented and should be expande
 
 See issues: [#3859](https://github.com/uutils/coreutils/issues/3859), [#3860](https://github.com/uutils/coreutils/issues/3860), [#3861](https://github.com/uutils/coreutils/issues/3861), [#3862](https://github.com/uutils/coreutils/issues/3862), [#3863](https://github.com/uutils/coreutils/issues/3863). 
 
-- Difficulty: TBD
-- Size: TBD
-- Mentors: TBD
+- Difficulty: Medium
+- Size: 175 or 350 depending on the scope
+- Mentors: Terts Diepraam
 - Required skills:
   - Rust
   - Basic knowledge about the terminal
@@ -31,7 +31,7 @@ This is described in detail in [issue #3997](https://github.com/uutils/coreutils
 
 And was also discussed in [#1919](https://github.com/uutils/coreutils/issues/1919#issuecomment-846471073), [#3584](https://github.com/uutils/coreutils/issues/3584).
 
-- Difficulty: TBD
+- Difficulty: Hard
 - Size: TBD
 - Mentors: TBD
 - Required skills:
@@ -53,26 +53,17 @@ Better integration with the GNU tests, because they usually test many cases in o
 
 This also might require thinking about sharing code between coreutils and findutils.
 
-- Difficulty: TBD
-- Size: TBD
-- Mentors: TBD
-- Required skills:
-  - Rust
-
-## Manpages
-We would like to generate nice manpages with the same information as the user documentation. These should be generated automatically and formatted nicely.
-
-- Difficulty: TBD
-- Size: TBD
+- Difficulty: Medium
+- Size: 175 hours
 - Mentors: TBD
 - Required skills:
   - Rust
 
 ## Refactoring `factor`
-`factor` is currently significantly slower than GNU `factor` and only supports numbers up to 2^64-1. See [issue 1559](https://github.com/uutils/coreutils/issues/1559) and [issue 1456](https://github.com/uutils/coreutils/issues/1456) for more information.
+The uutils `factor` is currently significantly slower than GNU `factor` and only supports numbers up to 2^64-1. See [issue 1559](https://github.com/uutils/coreutils/issues/1559) and [issue 1456](https://github.com/uutils/coreutils/issues/1456) for more information.
 
-- Difficulty: hard
-- Size: TBD
+- Difficulty: Hard
+- Size: 175 hours
 - Mentors: TBD
 - Required skills:
   - Rust
@@ -84,9 +75,9 @@ See [Using Lightweight Formal Methods to Validate a Key Value Storage Node In Am
 
 Most KLEE scaffolding was done for [KLEE 2021](https://project-oak.github.io/rust-verification-tools/2021/07/14/coreutils.html). 
 
-Start with "wc", formalize the command line grammar. Get it working under AFL++ and Klee. Add several proofs of resource use and correctness - especially proofs about operating system calls and memory/cache usage. Generalize to other tools. Try to unify the seeds for the fuzzer and KLEE so they can help each other find new paths. Use QEMU to test several operating systems and architectures. Automate detection of performance regressions - try to hunt for [accidentally quadratic](https://accidentallyquadratic.tumblr.com) behavior.
+Start with `wc`, formalize the command line grammar. Get it working under AFL++ and Klee. Add several proofs of resource use and correctness - especially proofs about operating system calls and memory/cache usage. Generalize to other tools. Try to unify the seeds for the fuzzer and KLEE so they can help each other find new paths. Use QEMU to test several operating systems and architectures. Automate detection of performance regressions - try to hunt for [accidentally quadratic](https://accidentallyquadratic.tumblr.com) behavior.
 
-Specific to "wc" - formalize the inner loop over a UTF-8 buffer into a finite state automata with counters that can generalize into SIMD width operations like [simdjson](https://simdjson.org). Further generalize into a monoid so K processors can combine results.
+Specific to `wc` - formalize the inner loop over a UTF-8 buffer into a finite state automata with counters that can generalize into SIMD width operations like [simdjson](https://simdjson.org). Further generalize into a monoid so K processors can combine results.
 
 - Difficulty: Mixed
 - Size: Mixed
@@ -107,8 +98,8 @@ Specific to "wc" - formalize the inner loop over a UTF-8 buffer into a finite st
 ## Official Redox support
 We want to support the Redox operating system, but are not actively testing against it. Since the last round of fixes in [#2550](https://github.com/uutils/coreutils/pull/2550), many changes have probably been introduced that break Redox support. This project would involve setting up Redox in the CI and fixing any issues that arise and porting features over.
 
-- Difficulty: TBD
-- Size: TBD
+- Difficulty: Medium
+- Size: 175 hours
 - Mentors: TBD
 - Required skills:
   - Rust
@@ -116,10 +107,12 @@ We want to support the Redox operating system, but are not actively testing agai
 ## Port GNU's `parse_datetime`
 GNU coreutils has a particularly complex function called `parse_datetime`, which parses absolute and relative date and time according to the rules specified [in the documentation](https://www.gnu.org/software/coreutils/manual/html_node/Date-input-formats.html). We currently only support a small subset of the formats that GNU's `parse_datetime` supports. This function is used for the `-d` option of `touch` and as input to `date`.
 
+At the end of the project, there should be a module (or crate) with a fully compatible datetime parser with an extensive test suite. 
+
 See [PR 4193](https://github.com/uutils/coreutils/pull/4193) and [`parse_date` in `touch`](https://github.com/uutils/coreutils/blob/6a9660f9f64c44db85ee2c130d892946d78781ab/src/uu/touch/src/touch.rs#L334)
 
-- Difficulty: TBD
-- Size: TBD
+- Difficulty: Hard
+- Size: ~350 hours
 - Mentors: TBD
 - Required skills:
   - Rust
