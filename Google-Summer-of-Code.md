@@ -1,3 +1,36 @@
+# What is Google Summer of Code?
+
+As Google explains it:
+
+> Google Summer of Code is a global, online program focused on bringing new contributors into open source software development. GSoC Contributors work with an open source organization on a 12+ week programming project under the guidance of mentors. 
+
+If you want to know more about how it works, check out the links below.
+
+**Useful links**:
+* [GSOC Contributor Guide](https://google.github.io/gsocguides/student/)
+* [GSOC FAQ](https://developers.google.com/open-source/gsoc/faq)
+* [GSOC Timeline](https://developers.google.com/open-source/gsoc/timeline) (important for deadlines!)
+
+# How to get started
+
+Here are some steps to follow if you want to apply for a GSOC project with uutils.
+
+0. **Check the requirements.** You have to meet [Google's requirements](https://developers.google.com/open-source/gsoc/faq#what_are_the_eligibility_requirements_for_participation) to apply. Specifically for uutils, it's best if you at least know some Rust and have some familiarity with using the coreutils.
+1. **Reach out to us!** We are happy to discuss potential projects and help you find a meaningful project for uutils. Tell us what interests you about the project and what experience you have and we can find a suitable project together. You can talk to the uutils maintainers on the [Discord server](https://discord.gg/wQVJbvJ). In particular, you can contact:
+    * Sylvestre Ledru (@sylvestre on GitHub and Discord)
+    * Terts Diepraam (@tertsdiepraam on GitHub and @terts on Discord)
+2. **Get comfortable with uutils.** To find a good project you need to understand the codebase. We recommend that you take a look at the code, the issue tracker and maybe try to tackle some [good-first-issues](https://github.com/uutils/coreutils/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22). Also take a look at our [contributor guidelines](https://github.com/uutils/coreutils/blob/main/CONTRIBUTING.md).
+3. **Find a project and a mentor.** We have a [list of potential projects](https://github.com/uutils/coreutils/wiki/GSOC-Project-Ideas) you can adapt or use as inspiration. Make sure discuss your ideas with the maintainers! Some project ideas below have suggested mentors you could contact.
+4. **Write the application.** You can do this with your mentor. The application has to go through Google, so make sure to follow all the advice in Google's [Contributor Guide](https://google.github.io/gsocguides/student/writing-a-proposal).
+
+# Tips
+
+* Make sure the project is concrete and well-defined.
+* Communication is super important!
+* Try to tackle some simple issues to get familiar with uutils.
+
+# Project Ideas
+
 This page contains project ideas for the Google Summer of Code for uutils. Feel free to suggest project ideas of your own.
 
 [Guidelines for the project list](https://google.github.io/gsocguides/mentor/defining-a-project-ideas-list)
