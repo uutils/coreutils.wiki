@@ -31,6 +31,16 @@ An existing implementation of SELinux can be found in the `id` util, the changes
 
 To run SELinux in the GitHub CI, we start Fedora images, build our implementation with feat_selinux [4][5] and run the tests.
 
+## To develop locally
+
+On Debian/Ubuntu:
+
+```
+sudo apt install selinux-basics selinux-policy-default auditd
+sudo selinux-activate
+sudo reboot
+sestatus
+```
 
 ## Other resources
 
