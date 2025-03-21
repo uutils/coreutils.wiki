@@ -29,22 +29,18 @@ An existing implementation of SELinux can be found in the `id` util, the changes
 
 ## SELinux and CI/CD
 
-Githubs CI/CD runners don't permit using SELinux. As such, any features that rely on SELinux cannot be tested through CI/CD and thus can only be tested by developers that have appropriate host devices or virtual machines at their disposal.
-
-This limitation stems from the fact that Github runners are containers that are spawned inside a VM running Ubuntu. The Ubuntu installations used for this don't run SELinux-enabled kernels, and as containers interface with the Host kernels, these can't use SELinux either. [Red Hat Enterprise Linux][5]-like distributions (e.g., [Fedora][6], [CentOS][7], [RockyLinux][8]) are suitable for testing software based on SELinux, either on hardware or inside virtual machines, but not in containers.
+To run SELinux in the GitHub CI, we start Fedora images, build our implementation with feat_selinux [4][5] and run the tests.
 
 
 ## Other resources
 
-- [The PR that kicked off the SELinux discussion][4]
+- [The PR that kicked off the SELinux discussion][6]
 
 
 
 [1]: https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html/using_selinux/index
 [2]: https://crates.io/crates/selinux
 [3]: https://github.com/uutils/coreutils/pull/2438/commits/7abc6a665ef8d8be53ed5ef9e2678fcea040cd0c
-[4]: https://github.com/uutils/coreutils/pull/2075
-[5]: https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux
-[6]: https://getfedora.org/
-[7]: https://www.centos.org/
-[8]: https://rockylinux.org/
+[4]: https://github.com/uutils/coreutils/blob/main/.github/workflows/CICD.yml
+[5]: https://github.com/uutils/coreutils/blob/main/.github/workflows/GnuTests.yml
+[6]: https://github.com/uutils/coreutils/pull/2075
